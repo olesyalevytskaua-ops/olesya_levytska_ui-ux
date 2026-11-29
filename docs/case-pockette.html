@@ -509,12 +509,7 @@ html[data-theme="dark"] .pk-gallery{background:#241b21;border-color:#604650}html
     </div>
   </section>
 </main>
-<footer>
-<a class="brand" href="./"><span class="brand-name">Olesya Levytska</span><span class="brand-dot" aria-hidden="true"></span></a>
-<p>Making complex products easier to use.</p>
-<a href="mailto:olesyalevytskaua@gmail.com">Let’s talk ↗</a>
-<small>© 2026 Olesya Levytska</small>
-</footer>
+<footer><a class="brand" href="./"><span class="brand-name">Olesya Levytska</span><span class="brand-dot" aria-hidden="true"></span></a><p>Making complex products easier to use.</p><a class="text-link" href="ai-films.html">AI films ✦</a><a class="text-link footer-contact" href="mailto:olesyalevytskaua@gmail.com">Let’s talk <span class="link-arrow" aria-hidden="true">↗</span></a><small>© 2026 Olesya Levytska</small></footer>
 
 <script>
 (()=>{const root=document.querySelector('[data-pk-gallery]');if(!root)return;const slides=[...root.querySelectorAll('[data-pk-slide]')],dots=[...root.querySelectorAll('[data-pk-dot]')];let current=0,touchX=null;function show(i){current=(i+slides.length)%slides.length;slides.forEach((slide,n)=>{const selected=n===current;slide.classList.toggle('is-active',selected);slide.setAttribute('aria-hidden',String(!selected));slide.inert=!selected;slide.classList.remove('pk-splash-play')});if(slides[current].classList.contains('pk-splash-slide')&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){void slides[current].offsetWidth;slides[current].classList.add('pk-splash-play')}dots.forEach((dot,n)=>{dot.classList.toggle('is-active',n===current);if(n===current)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')})}root.querySelector('[data-pk-prev]').addEventListener('click',()=>show(current-1));root.querySelector('[data-pk-next]').addEventListener('click',()=>show(current+1));dots.forEach((dot,n)=>dot.addEventListener('click',()=>show(n)));root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){if(e.target.matches('button'))return;e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1))}});root.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].clientX},{passive:true});root.addEventListener('touchend',e=>{if(touchX===null)return;let dx=e.changedTouches[0].clientX-touchX;touchX=null;if(Math.abs(dx)>45)show(current+(dx<0?1:-1))},{passive:true});show(0)})();
