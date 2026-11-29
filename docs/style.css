@@ -1100,3 +1100,11 @@ html{scroll-padding-top:128px}
 /* Home insights: 4th card fills the 2-column (tablet) grid, hidden at 3 and 1 columns */
 .insight-tablet-only{display:none}
 @media(min-width:651px) and (max-width:980px){.insight-tablet-only{display:flex}}
+/* Work cards: lift the whole card, but put the shadow and accent edge on the rounded cover only */
+.real-work-card{border-radius:18px}
+.real-work-card .case-cover{transition:box-shadow .25s ease,border-color .25s ease}
+.real-work-card:hover,.real-work-card:focus-visible{box-shadow:none;border-color:transparent}
+.real-work-card:hover .case-cover,.real-work-card:focus-visible .case-cover{border-color:var(--accent);box-shadow:0 22px 50px color-mix(in srgb,var(--accent) 22%,transparent)}
+.real-work-card:focus-visible{outline-offset:10px}
+/* About: the last career step closes on the section divider, not on its own line */
+.about-path>li:last-child{border-bottom:0;padding-bottom:0}
