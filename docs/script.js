@@ -157,7 +157,7 @@ if (insightCarouselTriggers.length) {
       </div>
       <div class="insight-modal__footer">
         <span class="insight-modal__status" aria-live="polite">1 / 1</span>
-        <a class="button insight-modal__link" data-insight-link href="https://www.linkedin.com/in/olesya-levytska-321363193/">View on LinkedIn ↗</a>
+        <a class="button m-cta insight-modal__link" data-insight-link href="https://www.linkedin.com/in/olesya-levytska-321363193/"><span class="m-cta__label">View on LinkedIn ↗</span></a>
       </div>
     </section>`;
   document.body.append(modal);
@@ -288,7 +288,7 @@ if (contactLinks.length) {
       <p class="contact-role">Senior Product Designer · UI/UX</p>
       <p class="contact-statement">Designing smarter products.<br>From insight to impact.</p>
       <div class="contact-modal__actions">
-        <a class="button" href="mailto:olesyalevytskaua@gmail.com">Email me ↗</a>
+        <a class="button m-cta" href="mailto:olesyalevytskaua@gmail.com"><span class="m-cta__label">Email me ↗</span></a>
         <a class="text-link" href="https://www.linkedin.com/in/olesya-levytska-321363193/">LinkedIn ↗</a>
       </div>
       <p class="contact-email"><a href="mailto:olesyalevytskaua@gmail.com">olesyalevytskaua@gmail.com</a></p>

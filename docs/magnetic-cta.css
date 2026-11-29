@@ -50,3 +50,11 @@
   line-height: 0;
   will-change: transform, opacity;
 }
+
+/* Coloured case pages: keep each case's own button colours */
+.bw-next .button.m-cta { --m-cta-fill: #fff; --m-cta-ring: #fff; }
+.bw-next .button.m-cta:hover, .bw-next .button.m-cta:focus-visible { --m-cta-fill: var(--bw-red); }
+.bt-next .button.m-cta { --m-cta-fill: var(--bt); --m-cta-ring: var(--bt); }
+.bt-next .button.m-cta:hover, .bt-next .button.m-cta:focus-visible { --m-cta-fill: #4a3048; }
+.tp-next .button.m-cta { --m-cta-fill: #fff; --m-cta-ring: #fff; }
+.tp-next .button.m-cta:hover, .tp-next .button.m-cta:focus-visible { --m-cta-fill: var(--tp-red); }
