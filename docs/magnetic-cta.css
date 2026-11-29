@@ -1,0 +1,52 @@
+/* Magnetic CTA with running border.
+   Enhances the existing .button / .button-outline — add class "m-cta" and data-magnet,
+   and wrap the text in <span class="m-cta__label">. Motion lives in magnetic-cta.js. */
+
+@property --m-cta-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes m-cta-spin { to { --m-cta-angle: 360deg; } }
+
+.button.m-cta {
+  --m-cta-fill: var(--accent);
+  --m-cta-ring: var(--accent-strong);
+  --m-cta-glow: #22d3ee;
+  --m-cta-peak: #f0abfc;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--m-cta-fill), var(--m-cta-fill)) padding-box,
+    conic-gradient(from var(--m-cta-angle),
+      var(--m-cta-ring) 0 55%,
+      var(--m-cta-glow) 75%,
+      var(--m-cta-peak) 85%,
+      var(--m-cta-ring) 95%) border-box;
+  animation: m-cta-spin 3.2s linear infinite;
+}
+.button.m-cta:hover { --m-cta-fill: var(--accent-strong); }
+
+.button-outline.m-cta { --m-cta-fill: var(--bg); --m-cta-ring: var(--accent); }
+.button-outline.m-cta:hover { --m-cta-fill: var(--accent); }
+
+.m-cta__label { display: inline-block; }
+
+/* Tilted variant: straightens on hover and keyboard focus */
+.m-cta--tilted { rotate: -4deg; transition: rotate .4s cubic-bezier(.2, .8, .2, 1); }
+.m-cta--tilted:hover,
+.m-cta--tilted:focus-visible { rotate: 0deg; }
+
+@media (prefers-reduced-motion: reduce) {
+  .button.m-cta { animation: none; }
+  .m-cta--tilted { rotate: 0deg; }
+}
+
+/* Wand sparks — only created inside [data-wand] */
+.m-spark {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  line-height: 0;
+  will-change: transform, opacity;
+}
