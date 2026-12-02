@@ -14,7 +14,7 @@
   --m-cta-fill: var(--accent);
   --m-cta-ring: var(--accent-strong);
   --m-cta-glow: var(--accent-2-glow);
-  --m-cta-peak: color-mix(in srgb, var(--accent-2-glow) 35%, #fff);
+  --m-cta-peak: var(--glint-pink);
   border: 2px solid transparent;
   background:
     linear-gradient(var(--m-cta-fill), var(--m-cta-fill)) padding-box,

@@ -24,19 +24,22 @@
 <div class="ds-grid">
 <div class="ds-swatch"><i style="background:var(--accent)"></i><p><code>--accent</code><br>Brand. Fills, headings, focus ring.</p></div>
 <div class="ds-swatch"><i style="background:var(--accent-strong)"></i><p><code>--accent-strong</code><br>Hover / pressed fill.</p></div>
-<div class="ds-swatch"><i style="background:var(--accent-2)"></i><p><code>--accent-2</code><br>Teal. Hover frames, link underline on hover, brand dot.</p></div>
-<div class="ds-swatch"><i style="background:var(--accent-2-glow)"></i><p><code>--accent-2-glow</code><br>Running ring on buttons only.</p></div>
+<div class="ds-swatch"><i style="background:var(--accent-2)"></i><p><code>--accent-2</code><br>Teal. Link underline on hover, background wash.</p></div>
+<div class="ds-swatch"><i style="background:var(--accent-2-glow)"></i><p><code>--accent-2-glow</code><br>Teal half of the glint.</p></div>
+<div class="ds-swatch"><i style="background:var(--glint-pink)"></i><p><code>--glint-pink</code><br>Pink half of the glint.</p></div>
+<div class="ds-swatch"><i style="background:conic-gradient(from 200deg,var(--accent) 0 58%,var(--accent-2-glow) 70%,var(--glint-pink) 78%,var(--accent) 88%)"></i><p><code>glint frame</code><br>Lilac frame with a teal-pink glint.</p></div>
 <div class="ds-swatch"><i style="background:var(--accent-2-soft)"></i><p><code>--accent-2-soft</code><br>Background wash, status chips.</p></div>
 <div class="ds-swatch"><i style="background:var(--surface-2)"></i><p><code>--surface-2</code><br>Icon buttons, toggles.</p></div>
 <div class="ds-swatch"><i style="background:var(--ink)"></i><p><code>--ink</code></p></div>
 <div class="ds-swatch"><i style="background:var(--line)"></i><p><code>--line</code></p></div>
 </div>
-<ul class="ds-rules"><li>Lilac is the brand; teal is the live signal. Teal appears only on things that respond to the visitor, plus the brand dot.</li><li>Teal is never a fill and never body text. Proportion is roughly 90 / 10.</li><li>Focus ring stays lilac (<code>--accent</code>) everywhere for consistency.</li></ul>
+<ul class="ds-rules"><li>Lilac is the brand. The teal-pink glint marks things that respond to the visitor.</li><li>Every full frame is lilac with the glint on one side, never a solid teal frame.</li><li>Only buttons move (running ring). All other frames are static, so buttons take the most attention.</li><li>Teal is never a fill and never body text. Proportion is roughly 90 / 10.</li><li>Focus ring stays lilac (<code>--accent</code>) everywhere for consistency.</li></ul>
 </section>
 
 <section class="section"><p class="eyebrow">02 / BUTTON</p><h2>Button <span class="ds-status ok">component</span></h2>
 <div class="ds-row"><a class="button m-cta" href="#" data-magnet><span class="m-cta__label">Primary <span aria-hidden="true">→</span></span></a><a class="button button-outline m-cta" href="#" data-magnet><span class="m-cta__label">Secondary</span></a><a class="button m-cta m-cta--tilted" href="#" data-magnet><span class="m-cta__label">Tilted ✦</span></a><small>Markup: <code>&lt;a class="button m-cta" data-magnet&gt;&lt;span class="m-cta__label"&gt;…&lt;/span&gt;&lt;/a&gt;</code> · Variants: <code>button-outline</code>, <code>m-cta--tilted</code> · States: default, hover, focus-visible, reduced-motion</small></div>
-<div class="ds-row"><a class="text-link" href="#">Text link ↗</a><small>Hover: darker lilac + teal underline + 4px nudge.</small></div>
+<div class="ds-row"><a class="text-link" href="#">Text link ↗</a><small>Hover: darker lilac + teal underline + 4px nudge. Nav hover: lilac underline with the glint at the end.</small></div>
+<div class="ds-row"><span class="glint-frame" style="display:inline-block;border:1px solid;border-radius:12px;padding:18px 22px">Static glint frame (<code>.glint-frame</code>)</span><small>Used on card hover, carousel covers, theme switcher. No animation.</small></div>
 </section>
 
 <section class="section"><p class="eyebrow">03 / ICON BUTTON</p><h2>Icon button <span class="ds-status todo">not yet a component</span></h2>
@@ -44,6 +47,6 @@
 </section>
 
 <section class="section"><p class="eyebrow">04 / CARD</p><h2>Work card</h2>
-<div class="work-grid"><a class="real-work-card" href="#" style="border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--surface)"><div class="case-cover" style="aspect-ratio:16/7;background:var(--surface-2)"></div><h3>Hover me</h3><p>Lift, teal frame, lilac + teal shadow.</p><span class="case-link">Open case ↗</span></a></div>
+<div class="work-grid"><a class="real-work-card featured-card" href="#" style="border-radius:16px"><div class="case-cover" style="aspect-ratio:16/7;background:var(--surface-2)"></div><h3>Hover me</h3><p>Lift, lilac frame with a static teal-pink glint.</p><span class="case-link">Open case ↗</span></a></div>
 </section>
 </main></body></html>
