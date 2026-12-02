@@ -57,7 +57,7 @@
 
   if (reduced) return;
 
-  const COLORS = ["#a78bfa", "#22d3ee", "#f472b6", "#fde68a", "#ffffff"];
+  const COLORS = ["#a78bfa", "#2fd0dc", "#f0abfc", "#fde68a", "#ffffff"];
   const MAX_SPARKS = 40;
   const rnd = (a, b) => a + Math.random() * (b - a);
   let live = 0;
