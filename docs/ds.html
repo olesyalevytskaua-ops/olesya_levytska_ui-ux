@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design system — Olesya Levytska</title><meta name="robots" content="noindex,nofollow">
 <script>try{const t=localStorage.getItem('theme')||((matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261202-glint"><link rel="stylesheet" href="magnetic-cta.css?v=20261202-glint"><script src="magnetic-cta.js?v=20261202-glint" defer></script><script src="script.js?v=20261129-mcta" defer></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261202-glint2"><link rel="stylesheet" href="magnetic-cta.css?v=20261202-glint"><script src="magnetic-cta.js?v=20261202-glint" defer></script><script src="script.js?v=20261129-mcta" defer></script>
 <style>
 .ds-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
 .ds-swatch{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
@@ -27,7 +27,7 @@
 <div class="ds-swatch"><i style="background:var(--accent-2)"></i><p><code>--accent-2</code><br>Teal. Link underline on hover, background wash.</p></div>
 <div class="ds-swatch"><i style="background:var(--accent-2-glow)"></i><p><code>--accent-2-glow</code><br>Teal half of the glint.</p></div>
 <div class="ds-swatch"><i style="background:var(--glint-pink)"></i><p><code>--glint-pink</code><br>Pink half of the glint.</p></div>
-<div class="ds-swatch"><i style="background:conic-gradient(from 200deg,var(--accent) 0 58%,var(--accent-2-glow) 70%,var(--glint-pink) 78%,var(--accent) 88%)"></i><p><code>glint frame</code><br>Lilac frame with a teal-pink glint.</p></div>
+<div class="ds-swatch"><i style="background:conic-gradient(from 160deg,color-mix(in srgb,var(--accent) 55%,var(--line)) 0 58%,var(--accent-2-glow) 70%,var(--glint-pink) 78%,var(--accent) 88%)"></i><p><code>glint frame</code><br>Lilac frame with a teal-pink glint.</p></div>
 <div class="ds-swatch"><i style="background:var(--accent-2-soft)"></i><p><code>--accent-2-soft</code><br>Background wash, status chips.</p></div>
 <div class="ds-swatch"><i style="background:var(--surface-2)"></i><p><code>--surface-2</code><br>Icon buttons, toggles.</p></div>
 <div class="ds-swatch"><i style="background:var(--ink)"></i><p><code>--ink</code></p></div>
@@ -38,7 +38,7 @@
 
 <section class="section"><p class="eyebrow">02 / BUTTON</p><h2>Button <span class="ds-status ok">component</span></h2>
 <div class="ds-row"><a class="button m-cta" href="#" data-magnet><span class="m-cta__label">Primary <span aria-hidden="true">→</span></span></a><a class="button button-outline m-cta" href="#" data-magnet><span class="m-cta__label">Secondary</span></a><a class="button m-cta m-cta--tilted" href="#" data-magnet><span class="m-cta__label">Tilted ✦</span></a><small>Markup: <code>&lt;a class="button m-cta" data-magnet&gt;&lt;span class="m-cta__label"&gt;…&lt;/span&gt;&lt;/a&gt;</code> · Variants: <code>button-outline</code>, <code>m-cta--tilted</code> · States: default, hover, focus-visible, reduced-motion</small></div>
-<div class="ds-row"><a class="text-link" href="#">Text link ↗</a><small>Hover: darker lilac + teal underline + 4px nudge. Nav hover: lilac underline with the glint at the end.</small></div>
+<div class="ds-row"><a class="text-link" href="#">Text link ↗</a><small>Hover: text and underline take the glint gradient + 4px nudge. Nav hover: lilac underline with the glint at the end.</small></div>
 <div class="ds-row"><span class="glint-frame" style="display:inline-block;border:1px solid;border-radius:12px;padding:18px 22px">Static glint frame (<code>.glint-frame</code>)</span><small>Used on card hover, carousel covers, theme switcher. No animation.</small></div>
 </section>
 
