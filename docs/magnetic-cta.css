@@ -13,8 +13,8 @@
 .button.m-cta {
   --m-cta-fill: var(--accent);
   --m-cta-ring: var(--accent-strong);
-  --m-cta-glow: #22d3ee;
-  --m-cta-peak: #f0abfc;
+  --m-cta-glow: var(--accent-2-glow);
+  --m-cta-peak: color-mix(in srgb, var(--accent-2-glow) 35%, #fff);
   border: 2px solid transparent;
   background:
     linear-gradient(var(--m-cta-fill), var(--m-cta-fill)) padding-box,
