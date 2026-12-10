@@ -28,3 +28,10 @@
 @media(max-width:760px){.ai-film__why{grid-template-columns:1fr}.ai-film__why h3,.ai-film__why ul{grid-row:auto}.ai-film__why ul+h3{margin-top:16px}}
 .ai-film--span2{grid-column:span 2}
 @media(max-width:650px){.ai-film--span2{grid-column:auto}.ai-film--vertical video{max-height:80vh;width:auto;max-width:100%;margin-inline:auto}}
+/* Vertical film with its story beside it */
+.ai-film--feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 40px;align-items:center}
+.ai-film--feature video{aspect-ratio:9/16;max-height:720px;width:auto;max-width:100%;justify-self:center}
+.ai-film--feature .ai-film__why{grid-template-columns:1fr;max-width:none}
+.ai-film--feature .ai-film__why h3,.ai-film--feature .ai-film__why ul{grid-row:auto}
+.ai-film--feature .ai-film__why ul+h3{margin-top:12px}
+@media(max-width:760px){.ai-film--feature{grid-template-columns:1fr}.ai-film--feature video{max-height:80vh}}

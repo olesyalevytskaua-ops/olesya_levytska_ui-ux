@@ -71,3 +71,9 @@ Secondary case (card 10 on Work, after ThePause in the next-project chain). Sour
 ## Midlife quiz case study — 12 October 2026
 
 Three character WebP files (Cat Queen, Gym Rat, Mountain Addict) copied unchanged from the user's published quiz repository into docs/images/quiz. These are original project illustrations, not interface screenshots. The case records illustration studies, emotional-pattern scoring, AI-assisted delivery, and a marketing hypothesis; it makes no audience-impact or psychological-validation claims.
+
+## Harmoni "Chapters" brand film — 10 December 2026
+Added to the AI Films page (docs/ai-films.html) directly after the Harmoni 30-second ad, as a vertical film with its story beside it (.ai-film--feature).
+
+- docs/images/ai-films/harmoni-chapters-9x16.mp4 — 1080 × 1920 H.264 + AAC, 18.6 s, ~5.2 MB; source: Harmoni_chapters_branded_Childhood_v5_Perimenopause.mp4 (15.6 MB), re-encoded for web
+- docs/images/ai-films/harmoni-chapters-9x16-poster.webp — 720 × 1280 frame at 13 s (the meeting on the bench)
