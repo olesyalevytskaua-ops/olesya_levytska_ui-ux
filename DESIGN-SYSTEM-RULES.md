@@ -23,3 +23,13 @@ Prefer motion tied to the visitor's own scroll over motion that runs on its own.
 ## Entrance motion
 
 Use short, one-time dissolves as content enters view, with restrained staggering for peer cards. Entrance animation does not imply clickability; static cards retain no hover treatment. Respect reduced motion, keep keyboard-focused content visible immediately, and show every block in print/PDF. Without JavaScript or IntersectionObserver, content must remain visible.
+
+## Corner radius
+
+Use the radius tokens in `docs/style.css`; do not hardcode new values for these roles.
+
+- `--r-card` (18px): cards, dialogs and standalone project covers.
+- `--r-panel` (14px): panels, callouts, screenshots and video inside page text.
+- `--r-inner` (6px): images and covers inside a card. The inner radius is always smaller than the card radius.
+
+Pills (999px), circles and device mockups keep their own shapes.

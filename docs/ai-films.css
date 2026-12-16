@@ -4,7 +4,7 @@
 .ai-film-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
 .ai-film{margin:0}
 .ai-film--wide{grid-column:1/-1}
-.ai-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1a120c;border-radius:14px;box-shadow:0 18px 55px var(--shadow)}
+.ai-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1a120c;border-radius:var(--r-panel);box-shadow:0 18px 55px var(--shadow)}
 .ai-film--vertical video{aspect-ratio:9/16}
 .ai-film figcaption{display:grid;gap:6px;margin-top:4px}
 .ai-film figcaption strong{color:var(--ink);font-size:20px;font-weight:550;letter-spacing:-.4px}
