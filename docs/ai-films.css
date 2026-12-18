@@ -35,3 +35,13 @@
 .ai-film--feature .ai-film__why h3,.ai-film--feature .ai-film__why ul{grid-row:auto}
 .ai-film--feature .ai-film__why ul+h3{margin-top:12px}
 @media(max-width:760px){.ai-film--feature{grid-template-columns:1fr}.ai-film--feature video{max-height:80vh}}
+/* App Store header (21:9) */
+.ai-film--ultrawide video{aspect-ratio:1920/824}
+/* Two Reels side by side with their story */
+.ai-film--pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:24px 32px;align-items:center}
+.ai-film--pair video{aspect-ratio:9/16;max-height:640px;width:100%;object-fit:cover}
+.ai-film--pair .ai-film__why{grid-template-columns:1fr;max-width:none}
+.ai-film--pair .ai-film__why h3,.ai-film--pair .ai-film__why ul{grid-row:auto}
+.ai-film--pair .ai-film__why ul+h3{margin-top:12px}
+@media(max-width:980px){.ai-film--pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ai-film--pair figcaption{grid-column:1/-1}}
+@media(max-width:650px){.ai-film--pair{grid-template-columns:1fr}.ai-film--pair video{max-height:none;width:100%}}
