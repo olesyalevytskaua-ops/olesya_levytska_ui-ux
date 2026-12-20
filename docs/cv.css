@@ -97,3 +97,6 @@
 
 /* Comfortable tap targets for contact links (WCAG 2.5.8) */
 @media screen{.contact{row-gap:0}.contact a{padding-block:4px}}
+
+/* Primary UK phone: same link colour as other contacts, slightly heavier. */
+.resume .contact a.contact-primary{font-weight:700}
