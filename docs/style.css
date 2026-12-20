@@ -452,7 +452,7 @@ footer .footer-contact:hover,footer .footer-contact:focus-visible{transform:none
 }
 @media print{.hero-refined .hero-entrance{animation:none!important;opacity:1!important;transform:none!important}}
 
-/* Actual VesselHaven development screenshots. */
+/* Actual development screenshots. */
 .vessel-case-page .vessel-workflow-detail{margin-top:48px}
 .vessel-case-page .vessel-image-dialog img{max-width:100%}
 
@@ -1152,3 +1152,6 @@ html{scroll-padding-top:128px}
  :root:not([data-theme="dark"]) body{background:radial-gradient(ellipse 70% 520px at 85% 0%,#eeedf4 0%,transparent 75%),radial-gradient(ellipse 45% 380px at 0% 55%,var(--accent-2-soft) 0%,transparent 70%),linear-gradient(155deg,#faf9fb 0%,#f5f5f7 55%,#f0f1f4 100%)}
  :root[data-theme="dark"] body{background:radial-gradient(ellipse 45% 380px at 0% 55%,var(--accent-2-soft) 0%,transparent 70%),var(--bg)}
 }
+
+/* Yacht SaaS case (client under NDA): no client logo, so the hero title stays visible. */
+.vessel-case-page .vessel-hero-copy h1{color:var(--ink);position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;margin:0 0 18px;font-size:clamp(40px,5.2vw,68px);line-height:1.04;letter-spacing:-.02em}

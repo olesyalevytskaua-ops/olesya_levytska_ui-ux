@@ -1,4 +1,4 @@
-/* Scoped additions to the VesselHaven prototyping story; inherit both site themes. */
+/* Scoped additions to the Yacht SaaS prototyping story; inherit both site themes. */
 .vessel-explorations{margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
 .vessel-explorations>.eyebrow{margin-bottom:24px}
 .vessel-exploration{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,48px);align-items:center}

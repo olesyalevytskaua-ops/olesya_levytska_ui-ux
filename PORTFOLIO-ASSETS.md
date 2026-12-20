@@ -3,7 +3,7 @@
 ## Pages
 The portfolio has Home, Work, a native HTML CV, Contact, and nine standalone case-study pages in docs/. Each case page has a readable text overview and the original Figma visual story. Case images use a picture element to select the mobile export at 600px or below.
 
-Case studies: Harmoni, VesselHaven, Vaults1, Remedy Design System 2.0, She Matters, Caraway Health, Between Health, Breakthrough Therapy, and ThePause.
+Case studies: Harmoni, Yacht SaaS, Vaults1, Remedy Design System 2.0, She Matters, Caraway Health, Between Health, Breakthrough Therapy, and ThePause.
 
 ## Image mapping
 - docs/images/cases/between-desktop.png — 1200 × 6372 px; source: Between.png
@@ -22,8 +22,8 @@ Case studies: Harmoni, VesselHaven, Vaults1, Remedy Design System 2.0, She Matte
 - docs/images/cases/the-pause-mobile.png — 375 × 6734 px; source: The pause.png
 - docs/images/cases/vaults-desktop.png — 1200 × 5067 px; source: Vaults Desctop.png
 - docs/images/cases/vaults-mobile.png — 375 × 7535 px; source: Vaults Mobile.png
-- docs/images/cases/vesselhaven-desktop.png — 1200 × 8035 px; source: VesselHaven.png
-- docs/images/cases/vesselhaven-mobile.png — 375 × 13590 px; source: VesselHaven mobile.png
+- docs/images/cases/yacht-saas-desktop.png — 1200 × 8035 px; source: Yacht SaaS.png
+- docs/images/cases/yacht-saas-mobile.png — 375 × 13590 px; source: Yacht SaaS mobile.png
 - docs/images/cases/mm-app-map.webp — 1600 × 1080 px; source: App_map1x.png (Misemio)
 - docs/images/cases/mm-empathy-map.webp — 1200 × 1040 px; source: Empathy_map1x.png (Misemio)
 - docs/images/cases/mm-user-flows.webp — 1600 × 1377 px; source: User_flows__emotions1x.png (Misemio)
@@ -47,14 +47,14 @@ Case PNG originals total approximately 42 MB; only the appropriate desktop/mobil
 
 Local command and browser runtimes continue to fail during sandbox initialization. Visual browser QA, print preview, and image optimization could not be performed. No successful browser test is claimed.
 
-## VesselHaven actual development screenshots — 11 October 2026
+## Yacht SaaS actual development screenshots — 11 October 2026
 Owner-supplied mobile screenshots replace the white calendar and event-editor illustrations, which were not part of the app. Original screenshots are retained unchanged, including mobile browser chrome. All five images are 709 × 1536 px.
 
-- docs/images/cases/vesselhaven-onboarding-role.jpg — source: IMG_0889.jpeg
-- docs/images/cases/vesselhaven-onboarding-complete.jpg — source: IMG_0890.jpeg
-- docs/images/cases/vesselhaven-plan-calendar.jpg — source: IMG_0894.jpeg
-- docs/images/cases/vesselhaven-plan-calendar-weekend.jpg — source: IMG_0895.jpeg
-- docs/images/cases/vesselhaven-event-details.jpg — source: IMG_0896.jpeg
+- docs/images/cases/yacht-saas-onboarding-role.jpg — source: IMG_0889.jpeg
+- docs/images/cases/yacht-saas-onboarding-complete.jpg — source: IMG_0890.jpeg
+- docs/images/cases/yacht-saas-plan-calendar.jpg — source: IMG_0894.jpeg
+- docs/images/cases/yacht-saas-plan-calendar-weekend.jpg — source: IMG_0895.jpeg
+- docs/images/cases/yacht-saas-event-details.jpg — source: IMG_0896.jpeg
 
 The case now shows two owner onboarding screens, two weekly calendar views, and one event-detail screen. It does not present these screenshots as an event-creation wizard or as proof of measured conversion improvement.
 
