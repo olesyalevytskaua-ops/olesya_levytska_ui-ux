@@ -77,3 +77,10 @@ Added to the AI Films page (docs/ai-films.html) directly after the Harmoni 30-se
 
 - docs/images/ai-films/harmoni-chapters-9x16.mp4 — 1080 × 1920 H.264 + AAC, 18.6 s, ~5.2 MB; source: Harmoni_chapters_branded_Childhood_v5_Perimenopause.mp4 (15.6 MB), re-encoded for web
 - docs/images/ai-films/harmoni-chapters-9x16-poster.webp — 720 × 1280 frame at 13 s (the meeting on the bench)
+
+## Invoice desk case study — 21 December 2026
+Independent project, first card in the independent projects on Home and Work.
+
+- docs/case-invoice-desk.html — case page in the product's own colours, light in both site themes
+- docs/images/invoice-desk/{dashboard,repeat,payment,summary}.webp — 600 × 1298, screenshots of the app with its sample data
+- docs/images/invoice-desk/invoice-pdf.webp — 900 × 800, top of a PDF made by the app
