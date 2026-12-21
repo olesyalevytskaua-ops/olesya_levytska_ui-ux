@@ -6,7 +6,7 @@
 
 A personal portfolio designed and built by **Olesya Levytska**, Senior Product & UX/UI Designer working across healthcare, AI-powered products and SaaS.
 
-[Visit the portfolio](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/) · [Read the build story](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/case-portfolio.html) · [View CV](https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/cv.html)
+[Visit the portfolio](https://olesyalevytska.com/) · [Read the build story](https://olesyalevytska.com/case-portfolio.html) · [View CV](https://olesyalevytska.com/cv.html)
 
 ![Portfolio banner with product interfaces and research visuals](docs/images/portfolio-social-20261013.jpg)
 

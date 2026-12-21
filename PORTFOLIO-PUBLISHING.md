@@ -7,7 +7,7 @@ The portfolio is a dependency-free static site in `docs/`. Existing root files a
 2. Open repository Settings → Pages.
 3. Select **Deploy from a branch**, branch **main**, folder **/docs**, then Save.
 4. Wait for the Pages deployment to finish.
-5. Visit https://olesyalevytskaua-ops.github.io/olesya_levytska_ui-ux/
+5. Visit https://olesyalevytska.com/
 
 Do not select the repository root: the site lives in docs.
 
