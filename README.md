@@ -20,12 +20,12 @@ This ownership applies to the portfolio website. Commercial case studies describ
 
 | Scope | Verified count |
 | --- | --- |
-| Core pages | 6 — Home, Work, About, Insights, CV, Contact |
-| Product case studies | 13 — excluding the portfolio build story |
+| Core pages | 7 — Home, Work, Services, About, Insights, CV, Contact |
+| Product case studies | 14 — excluding the portfolio build story |
 | Colour themes | 2 — light and dark |
 | Frontend frameworks | 0 — plain HTML, CSS and JavaScript |
 
-Snapshot: **16 November 2026**. These figures describe the build, not traffic, conversion or independently audited accessibility results.
+Snapshot: **21 December 2026**. These figures describe the build, not traffic, conversion or independently audited accessibility results.
 
 ## What the site demonstrates
 
