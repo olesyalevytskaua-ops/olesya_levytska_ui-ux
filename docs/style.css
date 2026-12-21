@@ -445,8 +445,8 @@ header{z-index:50}
 /* Footer contact reuses text-link colors and focus, with movement confined to its arrow. */
 footer .footer-contact{display:inline-flex;align-items:center;gap:6px;min-height:44px}
 footer .footer-contact:hover,footer .footer-contact:focus-visible{transform:none}
-.footer-contact .link-arrow{display:inline-block;transition:transform .2s ease}
-.footer-contact:hover .link-arrow,.footer-contact:focus-visible .link-arrow{transform:translateX(4px)}
+.footer-contact .link-arrow{display:inline-block;margin-inline:0;transition:margin .2s ease}
+.footer-contact:hover .link-arrow,.footer-contact:focus-visible .link-arrow{margin-inline:4px -4px}
 @media(prefers-reduced-motion:reduce){
  .hero-refined .hero-entrance,.footer-contact .link-arrow{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}
 }
@@ -1155,3 +1155,34 @@ html{scroll-padding-top:128px}
 
 /* Yacht SaaS case (client under NDA): no client logo, so the hero title stays visible. */
 .vessel-case-page .vessel-hero-copy h1{color:var(--ink);position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;margin:0 0 18px;font-size:clamp(40px,5.2vw,68px);line-height:1.04;letter-spacing:-.02em}
+
+/* Services (freelance packages). Static cards: no hover affordance. */
+.availability{display:inline-flex;align-items:center;gap:10px;margin:0 0 26px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13px;line-height:1.4;color:var(--ink)}
+.availability-dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px var(--accent-2-soft)}
+.hero-refined .hero-copy>p.availability,.page-intro>p.availability{color:var(--ink);line-height:1.4;font-size:13px;max-width:none;margin-top:22px;margin-bottom:28px}
+.hero-refined .hero-copy>p.availability{margin-bottom:0}
+.service-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.service-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 18px;box-shadow:0 8px 24px var(--shadow);animation:soft-dissolve .65s ease-out both}
+.service-card h3{font-size:17px;font-weight:650;line-height:1.35;letter-spacing:-.3px;margin:0 0 8px}
+.service-card p{font-size:14px;line-height:1.55;margin:0}
+.service-card p.service-duration{display:inline-block;margin:0 0 14px;padding:3px 10px;border-radius:999px;background:var(--accent-2-soft);color:var(--accent-2);font-size:11px;font-weight:650;letter-spacing:.6px;text-transform:uppercase}
+.service-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-bottom:70px}
+.service-card--full{padding:32px;scroll-margin-top:110px}
+.service-card--full h2{font-size:clamp(24px,2.4vw,30px);margin-bottom:10px}
+.service-card--full h3{font-size:12px;font-weight:650;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink);margin:22px 0 8px}
+.service-card--full .service-fit{font-size:15px}
+.service-list{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+.service-list li{margin-bottom:6px}
+.service-card--full p.service-proof{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+.service-card--full strong{color:var(--ink);font-weight:650}
+.service-card--full .text-link{margin-left:6px}
+@media(min-width:651px){.service-detail-grid .service-card--full:last-child:nth-child(odd){grid-column:1/-1}}
+.service-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.service-steps li{border-top:2px solid var(--accent);padding-top:16px}
+.service-steps h3{font-size:18px;margin:6px 0}
+.service-steps p{font-size:14px;margin:0}
+.step-num{font-size:12px;font-weight:650;letter-spacing:1.5px;color:var(--accent)}
+@media(max-width:1100px){.service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:980px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.service-grid,.service-detail-grid,.service-steps{grid-template-columns:1fr}.service-card--full{padding:24px}.availability{border-radius:14px;align-items:flex-start}.availability-dot{margin-top:5px}}
+@media(prefers-reduced-motion:reduce){.service-card{animation:none!important}}
