@@ -33,3 +33,12 @@ Use the radius tokens in `docs/style.css`; do not hardcode new values for these 
 - `--r-inner` (6px): images and covers inside a card. The inner radius is always smaller than the card radius.
 
 Pills (999px), circles and device mockups keep their own shapes.
+
+## Letter spacing
+
+Set letter spacing in `em`, never in `px`, so it scales with the text. A fixed pixel value that looks right at 70px makes letters collide at 27px.
+
+- `--track-display` (-0.025em): page titles and large numerals.
+- `--track-heading` (-0.015em): section and card headings.
+
+Text under 20px stays between -0.01em and 0. The wordmark and product covers keep their own values.
