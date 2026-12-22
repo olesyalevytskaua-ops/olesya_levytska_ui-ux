@@ -20,14 +20,14 @@
 .booking-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(34px,6vw,72px) 0 32px}
 .booking-intro h1{font-size:clamp(36px,5.5vw,66px);line-height:1.12;letter-spacing:-.04em;margin:12px 0 18px}
 .booking-intro p{max-width:660px;font-size:clamp(16px,2vw,18px)}
-.booking-portrait{width:128px;height:128px;border-radius:50%;object-fit:cover}
-.booking-meta{display:flex;gap:8px 20px;flex-wrap:wrap;list-style:none;padding:0;margin:20px 0 24px;color:var(--muted);font-size:14px}
+.booking-portrait{width:128px;height:128px;border-radius:50%;object-fit:cover;outline:4px solid color-mix(in srgb,var(--accent) 16%,transparent);outline-offset:4px}
+.booking-meta{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:20px 0 24px;color:var(--ink);font-size:14px}.booking-meta li{border:1px solid var(--line);background:color-mix(in srgb,var(--accent) 7%,var(--bg));padding:5px 12px;border-radius:999px}
 .booking-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .booking-actions .button{min-height:48px;white-space:normal;justify-content:center}
-.booking-panel{border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;background:#fff;margin:0 0 56px}
-.booking-panel iframe{border:0;display:block;width:100%;height:740px}
+.booking-panel{border:1px solid color-mix(in srgb,var(--accent) 22%,var(--line));border-radius:var(--r-card);padding:clamp(8px,2vw,22px);overflow:hidden;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 13%,var(--bg)),color-mix(in srgb,var(--accent) 4%,var(--bg)));margin:0 0 56px;box-shadow:0 12px 36px color-mix(in srgb,var(--accent) 10%,transparent)}
+.booking-panel iframe{border:0;display:block;width:100%;height:740px;background:#fff;border-radius:var(--r-panel)}
 .booking-note{font-size:14px;margin:0 0 14px}
-@media(max-width:600px){.booking-intro{grid-template-columns:1fr;gap:18px;padding:28px 0 24px}.booking-portrait{width:76px;height:76px;grid-row:1}.booking-actions .button{width:100%}.booking-panel{margin-inline:0;margin-bottom:32px}.booking-panel iframe{height:860px}.booking-meta{gap:6px 14px}}
+@media(max-width:600px){.booking-intro{grid-template-columns:1fr;gap:18px;padding:28px 0 24px}.booking-portrait{width:76px;height:76px;grid-row:1}.booking-actions .button{width:100%}.booking-panel{margin-inline:0;margin-bottom:32px;padding:6px}.booking-panel iframe{height:860px}.booking-meta{gap:6px}}
 </style>
 </head>
 <body>
